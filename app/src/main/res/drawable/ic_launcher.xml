@@ -1,0 +1,8 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp" android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#1C5D99" android:pathData="M0,0h48v48h-48z" />
+    <!-- biểu tượng cơ sở dữ liệu: ba đĩa xếp chồng -->
+    <path android:fillColor="#FFFFFF" android:pathData="M12,13c0,-3 5.4,-5 12,-5s12,2 12,5s-5.4,5 -12,5s-12,-2 -12,-5z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M12,17c0,3 5.4,5 12,5s12,-2 12,-5v6c0,3 -5.4,5 -12,5s-12,-2 -12,-5z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M12,27c0,3 5.4,5 12,5s12,-2 12,-5v6c0,3 -5.4,5 -12,5s-12,-2 -12,-5z" />
+</vector>
